@@ -66,15 +66,15 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/construction-site-silhouette-sky-city-material_1127-2350.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/construction-site-silhouette-sky-city-material_1127-2350.jpg?_wi=1",
           imageAlt: "Echipa la lucru",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/male-worker-with-bulldozer-sand-quarry_1303-28094.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-worker-with-bulldozer-sand-quarry_1303-28094.jpg?_wi=1",
           imageAlt: "Utilaj pe santier",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/senior-man-taking-walk-outdoors-city_23-2150579697.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/senior-man-taking-walk-outdoors-city_23-2150579697.jpg?_wi=1",
           imageAlt: "Pavaje curte",
         },
         {
@@ -115,7 +115,7 @@ export default function LandingPage() {
           description: "Conexiuni rapide și sigure pentru orice tip de proprietate.",
           bentoComponent: "reveal-icon",
           icon: Droplets,
-          imageSrc: "http://img.b2bpic.net/free-photo/construction-site-silhouette-sky-city-material_1127-2350.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/construction-site-silhouette-sky-city-material_1127-2350.jpg?_wi=2",
           imageAlt: "professional construction worker underground pipes",
         },
         {
@@ -123,7 +123,7 @@ export default function LandingPage() {
           description: "Pregătirea terenului pentru proiecte de construcții la orice scară.",
           bentoComponent: "reveal-icon",
           icon: Wrench,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-worker-with-bulldozer-sand-quarry_1303-28094.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-worker-with-bulldozer-sand-quarry_1303-28094.jpg?_wi=2",
           imageAlt: "excavator on construction site detail",
         },
         {
@@ -131,7 +131,7 @@ export default function LandingPage() {
           description: "Soluții de pavare durabile și tehnici avansate de subtraversare.",
           bentoComponent: "reveal-icon",
           icon: MapPin,
-          imageSrc: "http://img.b2bpic.net/free-photo/senior-man-taking-walk-outdoors-city_23-2150579697.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/senior-man-taking-walk-outdoors-city_23-2150579697.jpg?_wi=2",
           imageAlt: "workers paving residential courtyard",
         },
       ]}
@@ -179,7 +179,7 @@ export default function LandingPage() {
           role: "Proprietar",
           company: "Rezidențial",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=1",
         },
         {
           id: "2",
@@ -211,7 +211,7 @@ export default function LandingPage() {
           role: "Administrator",
           company: "Blocuri noi",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=2",
         },
       ]}
       kpiItems={[
