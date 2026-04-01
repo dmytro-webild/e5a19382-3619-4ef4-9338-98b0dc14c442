@@ -123,7 +123,7 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "1",          name: "Ion Mureșan",          role: "Proprietar",          company: "Rezidențial",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=1"},
         {
           id: "2",          name: "Maria Popa",          role: "Project Manager",          company: "Construcții Urbane",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-holding-schematics_23-2148269799.jpg"},
@@ -135,7 +135,7 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/portrait-engineer-job-site-work-hours_23-2151589590.jpg"},
         {
           id: "5",          name: "Radu T.",          role: "Administrator",          company: "Blocuri noi",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-happy-young-man-pointing-camera_1262-3266.jpg?_wi=2"},
       ]}
       kpiItems={[
         {
